@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow specific files and folders to be tracked
+!outputs/
+!src/
+!src/data_io.py
+!src/model.py
+!src/run.py
+!.gitignore
+!README.md
+!requirements.txt
