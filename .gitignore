@@ -3,6 +3,8 @@
 
 # Allow specific files and folders to be tracked
 !outputs/
+!outputs/images/
+!outputs/images/*
 !src/
 !src/data_io.py
 !src/model.py
