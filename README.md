@@ -59,6 +59,23 @@ The model minimizes total weekly cost across the horizon, which is the sum of: `
 | **Production_and_Inventory** | opening inv, production (FG and SF only), procurement (RM only), demand (FG), BOM consumption (SF and RM), ending inv, backlog (FG) |
 | **Procurement_Plan** | weekly RM orders vs. supplier weekly caps |
 
+### Executive Summary
+![Executive Summary](outputs/images/executive_summary.PNG)
+
+### Station Schedule
+![Station Schedule](outputs/images/station_schedule_1.PNG)
+
+![Station Schedule](outputs/images/station_schedule_2.PNG)
+
+### Resource Allocation
+![Resource Allocation](outputs/images/resource_allocation.PNG)
+
+### Production and Inventory
+![Production and Inventory](outputs/images/production_and_inventory.PNG)
+
+### Procurement Plan
+![Procurement Plan](outputs/images/procurement_plan.PNG)
+
 ## Solver Settings
 - HiGHS via PuLP
 - time limit: 180s (default, configurable via `--time-limit` in `run.py`)
